@@ -16,7 +16,7 @@
   font-weight: 700;
   font-size: 14px;
   line-height: 1;
-  color: var(--color-bg); /* #F5F5F5 — как в оригинале */
+  color: var(--color-bg); 
   margin-left: 60px;
   padding-top: 10px;
 }
