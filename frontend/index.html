@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlaceMik</title>
+
+
+<link rel="stylesheet" href="css/base/reset.css">
+<link rel="stylesheet" href="css/base/variables.css">
+<link rel="stylesheet" href="css/base/typography.css">
+
+
+<link rel="stylesheet" href="css/layout/container.css">
+<link rel="stylesheet" href="css/layout/grid.css">
+
+
+<link rel="stylesheet" href="css/blocks/header.css">
+<link rel="stylesheet" href="css/blocks/menu-btn.css">
+<link rel="stylesheet" href="css/blocks/logo.css">
+<link rel="stylesheet" href="css/blocks/top-nav.css">
+<link rel="stylesheet" href="css/blocks/search.css">
+<link rel="stylesheet" href="css/blocks/lang-switcher.css">
+<link rel="stylesheet" href="css/blocks/user-actions.css">
+<link rel="stylesheet" href="css/blocks/subheader.css">
+<link rel="stylesheet" href="css/blocks/catalog-nav.css">
+<link rel="stylesheet" href="css/blocks/banner.css">
+<link rel="stylesheet" href="css/blocks/section-title.css">
+<link rel="stylesheet" href="css/blocks/products.css">
+<link rel="stylesheet" href="css/blocks/product-card.css">
+<link rel="stylesheet" href="css/blocks/product-price.css">
+<link rel="stylesheet" href="css/blocks/show-all.css">
+<link rel="stylesheet" href="css/blocks/new-products.css">
+<link rel="stylesheet" href="css/blocks/shops.css">
+<link rel="stylesheet" href="css/blocks/shop-card.css">
+<link rel="stylesheet" href="css/blocks/info.css">
+<link rel="stylesheet" href="css/blocks/watch-story.css">
+<link rel="stylesheet" href="css/blocks/watch-card.css">
+<link rel="stylesheet" href="css/blocks/footer.css">
+<link rel="stylesheet" href="css/blocks/modal.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="header">
+      <div class="header__left">
+        <div class="menu-btn">
+          <span class="menu-btn__line"></span>
+          <span class="menu-btn__line"></span>
+          <span class="menu-btn__line"></span>
+        </div>
+        <div class="logo">
+          <img class="logo__img" src="img/Full_logo.svg" alt="">
+        </div>
+      </div>
+
+      <div class="header__middle">
+        <nav class="top-nav">
+          <a href="#" class="top-nav__link">Покупателям</a>
+          <a href="#" class="top-nav__link">Поставщикам</a>
+          <a href="#" class="top-nav__link">Частые вопросы</a>
+        </nav>
+
+        <form class="search" action="" method="get">
+          <button type="button" class="search__category"><span>Везде</span></button>
+          <input class="search__input" type="search" name="q" required>
+          <img class="search__icon" src="img/Vector (1).svg" alt="">
+        </form>
+      </div>
+
+      <div class="header__right">
+        <div class="lang-switcher">
+          <img class="lang-switcher__flag" src="img/Flag Ru.svg" alt="">
+          <span class="lang-switcher__text">|Русский | ₽</span>
+        </div>
+
+        <div class="user-actions">
+          <div class="user-actions__item">
+            <a class="user-actions__icon" href=""><img src="img/user.svg" alt=""></a>
+            <p class="user-actions__text">Войти</p>
+          </div>
+          <div class="user-actions__item">
+            <a class="user-actions__icon" href=""><img src="img/like-heart.svg" alt=""></a>
+            <p class="user-actions__text">Избранное</p>
+          </div>
+          <div class="user-actions__item">
+            <a class="user-actions__icon" href=""><img src="img/cart.svg" alt=""></a>
+            <p class="user-actions__text">Корзина</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+    <section class="subheader">
+      <nav class="catalog-nav" aria-label="Catalog">
+        <div class="catalog-nav__header">
+          <p class="catalog-nav__title">Популярные категории</p>
+        </div>
+        <ul class="catalog-nav__list">
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/Vector.svg" alt="">
+            <a href="#" class="catalog-nav__link">Компьютеры и оргтехника</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/power-plug 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Электроника</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/microwave 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Бытовая техника</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/dress 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Одежда для женщин</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/t-shirt 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Одежда для мужчин</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/baby-boy 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Все для детей</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/Group.svg" alt="">
+            <a href="#" class="catalog-nav__link">Автотовары</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/lotus 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Красота и здоровье</a>
+          </li>
+          <li class="catalog-nav__item">
+            <img class="catalog-nav__icon" src="img/nav_icon/ball 1.svg" alt="">
+            <a href="#" class="catalog-nav__link">Спорт и развлечения</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="banner">
+        <img class="banner__img" src="img/baner1.png" alt="">
+      </div>
+
+      <!-- Появляются, когда каталог скрыт -->
+      <div class="subheader__extra">
+        <div class="shops__banner">
+          <img class="shops__banner-img" src="img/image 15.png" alt="">
+        </div>
+        <div class="shops__banner">
+          <img class="shops__banner-img" src="img/image 16.png" alt="">
+        </div>
+      </div>
+    </section>
+
+
+    <section class="products">
+      <h2 class="section-title">Успей купить</h2>
+      <div class="products-grid">
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1 (1).png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/phone 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/phone 4.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/phone 6.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+      </div>
+      <div class="show-all">
+        <button class="show-all__btn">Все товары</button>
+      </div>
+    </section>
+
+
+    <section class="new-products">
+      <h2 class="section-title">Новинки</h2>
+      <div class="new-products__grid">
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+      </div>
+    </section>
+
+
+    <section class="shops">
+      <h2 class="section-title">Магазин для вас</h2>
+      <div class="shops__grid">
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo1 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo3 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo3 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <div class="shops__banner">
+          <img class="shops__banner-img" src="img/image 14.png" alt="">
+        </div>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo5 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/hat 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo6 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/phone 2.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/Logo_store.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/phone 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <div class="shops__banner">
+          <img class="shops__banner-img" src="img/image 13.png" alt="">
+        </div>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/logo6 1.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/hat 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/Logo_store.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/hat 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/Logo_store.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/hat 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/hat 2.png" alt="">
+          </div>
+        </article>
+
+        <article class="shop-card">
+          <div class="shop-card__header">
+            <div class="shop-card__logo"><img src="img/Logo_store.png" alt=""></div>
+            <div class="shop-card__name"><p class="shop-card__name-text">Marple</p></div>
+          </div>
+          <div class="shop-card__products">
+            <img class="shop-card__product-img" src="img/boy 1.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 2.png" alt="">
+            <img class="shop-card__product-img" src="img/boy 3.png" alt="">
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============ РЕКОМЕНДАЦИИ ============ -->
+    <section class="recommendations">
+      <h2 class="section-title">Рекомендуемые для вас товары</h2>
+      <div class="products-grid">
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="Товар">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 зеленая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="Товар">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <span class="product-card__badge">-25%</span>
+            <img class="product-card__img" src="img/boy 1.png" alt="Товар">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 зеленая</p>
+          <div class="product-price">
+            <span class="product-price__current product-price__current--sale">1 999 ₽</span>
+            <span class="product-price__old">2 499 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img class="product-card__img" src="img/boy 3.png" alt="">
+            <div class="product-card__img-hover"></div>
+          </div>
+          <p class="product-card__title">Футболка с дизайнерским принтом Super Shape 02 фиолетовая</p>
+          <div class="product-price">
+            <span class="product-price__current">1 999 ₽</span>
+          </div>
+          <div class="product-card__rating">
+            <span>4.9</span>
+            <span class="product-card__star">★</span>
+            <span class="product-card__reviews">14 отзывов</span>
+          </div>
+          <button class="product-card__cart-btn">В корзину</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="info">
+      <h2 class="section-title">Широкий ассортимент и высокое качество</h2>
+      <p class="info__text">
+        Интернет-магазин PlaceMik – это доступные цены, широкий, регулярно обновляемый ассортимент.
+        В онлайн-каталоге PlaceMik представлено около 35 000 ведущих брендов женской, мужской и детской одежды и обуви.
+        Покупателям предлагается электроника, книжная продукция, детские товары.
+        В интернет-магазине можно приобрести продукцию для дома, продукты питания, товары для красоты, ювелирные изделия, игрушки.
+        Для удобства пользования онлайн-каталог поделен на разделы, все товары можно сортировать по ряду критериев: цена, материал изготовления
+      </p>
+    </section>
+
+
+    <section class="watch-story">
+      <h2 class="section-title">Ранее вы смотрели</h2>
+      <div class="watch-story__grid">
+
+        <article class="watch-card">
+          <div class="watch-card__img"><img src="img/boy 3.png" alt=""></div>
+          <div class="watch-card__body">
+            <p class="watch-card__title">Футболка с дизайнерским принтом Super Shape 01 градиент</p>
+            <div class="product-price">
+              <span class="product-price__current">от 1 999 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="watch-card">
+          <div class="watch-card__img"><img src="img/boy 3.png" alt=""></div>
+          <div class="watch-card__body">
+            <p class="watch-card__title">Футболка с дизайнерским принтом Super Shape 01 градиент</p>
+            <div class="product-price">
+              <span class="product-price__current">от 1 999 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="watch-card">
+          <div class="watch-card__img"><img src="img/boy 3.png" alt=""></div>
+          <div class="watch-card__body">
+            <p class="watch-card__title">Футболка с дизайнерским принтом Super Shape 01 градиент</p>
+            <div class="product-price">
+              <span class="product-price__current">от 1 999 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="watch-card">
+          <div class="watch-card__img"><img src="img/boy 3.png" alt=""></div>
+          <div class="watch-card__body">
+            <p class="watch-card__title">Футболка с дизайнерским принтом Super Shape 01 градиент</p>
+            <div class="product-price">
+              <span class="product-price__current">от 1 999 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="watch-card">
+          <div class="watch-card__img"><img src="img/boy 3.png" alt=""></div>
+          <div class="watch-card__body">
+            <p class="watch-card__title">Футболка с дизайнерским принтом Super Shape 01 градиент</p>
+            <div class="product-price">
+              <span class="product-price__current">от 1 999 ₽</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="footer__nav">
+        <div class="footer__col">
+          <p class="footer__col-title">Покупателям</p>
+          <a class="footer__link">Защита покупателя</a>
+          <a class="footer__link">Условия оплаты</a>
+          <a class="footer__link">Условия использования</a>
+          <a class="footer__link">Регистрация аккаунта</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Поставщикам</p>
+          <a class="footer__link">Как стать продавцом</a>
+          <a class="footer__link">Правила участия</a>
+          <a class="footer__link">Личный кабинет продавца</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">О компании</p>
+          <a class="footer__link">О PlaceMik</a>
+          <a class="footer__link">Новости</a>
+          <a class="footer__link">Часто задаваемые вопросы</a>
+          <a class="footer__link">Служба поддержки</a>
+          <a class="footer__link">Сообщить о нарушении авторских прав</a>
+        </div>
+      </div>
+
+      <div class="footer__logo">
+        <img src="img/Logo_for_footer.svg" alt="">
+      </div>
+
+      <div class="footer__side">
+        <div class="footer__subscribe">
+          <p class="footer__subscribe-text">Хотите быть в курсе последних новостей и акций?</p>
+          <form class="footer__form" action="" method="get">
+            <input class="footer__input" type="search" name="q" required>
+            <button type="button" class="footer__btn">
+              <span class="footer__btn-text">Подписаться</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="footer__social">
+          <p class="footer__social-title">Мы в соцсетях</p>
+          <div class="footer__social-list">
+            <img class="footer__social-icon" src="img/vk-brands.svg" alt="">
+            <img class="footer__social-icon" src="img/instagram (1).svg" alt="">
+            <img class="footer__social-icon" src="img/facebook-f-brands.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="productModal">
+    <button type="button" class="modal__close" aria-label="Закрыть">×</button>
+    <div class="modal__image-wrap">
+      <img class="modal__image" src="" alt="">
+    </div>
+    <div class="modal__body">
+      <h2 class="modal__title"></h2>
+      <p class="modal__desc"></p>
+      <p class="modal__price"></p>
+      <button type="button" class="modal__btn">
+        <span class="modal__btn-text">В корзину</span>
+      </button>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

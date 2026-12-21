@@ -1,0 +1,20 @@
+.menu-btn {
+  width: 77px;
+  height: 77px;
+  background: var(--gradient-main);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-btn__line {
+  display: block;
+  width: 30px;
+  height: 4px;
+  background-color: var(--color-white);
+  border-radius: 2px;
+}

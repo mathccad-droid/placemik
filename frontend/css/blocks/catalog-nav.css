@@ -1,0 +1,41 @@
+.catalog-nav {
+  width: 296px;
+  height: 349px;
+  background-color: var(--color-white);
+}
+
+.catalog-nav__header {
+  width: 296px;
+  height: 36px;
+  background: var(--gradient-main);
+  margin-bottom: 12px;
+}
+
+.catalog-nav__title {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--color-bg); /* #F5F5F5 — как в оригинале */
+  margin-left: 60px;
+  padding-top: 10px;
+}
+
+.catalog-nav__list {
+  list-style-type: none;
+  display: grid;
+  gap: 10px;
+  justify-content: center;
+}
+
+.catalog-nav__item {
+  display: flex;
+  font-family: var(--font-roboto);
+  font-weight: 300;
+  font-size: 14px;
+  gap: 12px;
+}
+
+.catalog-nav__link {
+  color: var(--color-black);
+}

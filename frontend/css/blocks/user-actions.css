@@ -1,0 +1,28 @@
+.user-actions {
+  width: 268px;
+  height: 50px;
+  display: flex;
+  gap: 50px;
+}
+
+.user-actions__item {
+  display: grid;
+  max-width: 40px;
+  max-height: 47px;
+  gap: 5px;
+  justify-items: center;
+  align-content: center;
+}
+
+.user-actions__icon {
+  width: 26px;
+  height: 26px;
+  display: grid;
+}
+
+.user-actions__text {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+}

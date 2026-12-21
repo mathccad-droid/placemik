@@ -1,0 +1,40 @@
+.search {
+  display: flex;
+  width: 625px;
+  height: 46px;
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-white);
+}
+
+.search__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 14px;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.search__category {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 18px;
+  background-color: var(--color-search-cat-bg);
+  border: none;
+  color: var(--color-search-cat-text);
+  cursor: pointer;
+  flex-shrink: 0;
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.search__icon {
+  width: 26px;
+  height: 26px;
+  margin-top: 10px;
+  margin-right: 10px;
+}

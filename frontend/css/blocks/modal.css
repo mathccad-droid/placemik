@@ -1,0 +1,88 @@
+dialog:modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+}
+
+.modal {
+  max-width: 550px;
+  max-height: 332px;
+  padding: 28px 24px 24px;
+  border: none;
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  overflow: auto;
+  color: var(--color-modal-text);
+  font-family: inherit;
+  display: flex;
+  position: relative;
+}
+
+.modal:not([open]) {
+  display: none;
+}
+
+.modal__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: var(--radius-round);
+  background-color: var(--color-muted);
+  color: var(--color-white);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.modal__image-wrap {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.modal__image {
+  width: 237px;
+  height: 237px;
+  object-fit: contain;
+}
+
+.modal__body {
+  margin-left: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal__title {
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+
+.modal__desc {
+  font-size: 13px;
+  color: var(--color-modal-desc);
+}
+
+.modal__price {
+  font-size: 24px;
+  margin-bottom: 85px;
+}
+
+.modal__btn {
+  width: 130px;
+  height: 35px;
+  background: var(--gradient-main);
+  border: none;
+  cursor: pointer;
+}
+
+.modal__btn-text {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-white);
+}

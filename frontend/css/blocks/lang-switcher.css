@@ -1,0 +1,12 @@
+.lang-switcher {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.lang-switcher__flag {
+  width: 20px;
+  height: 13px;
+}

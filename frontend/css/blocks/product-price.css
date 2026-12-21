@@ -1,0 +1,22 @@
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.product-price__current {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.product-price__current--sale {
+  color: var(--color-sale);
+}
+
+.product-price__old {
+  font-size: 13px;
+  color: var(--color-muted);
+  text-decoration: line-through;
+}

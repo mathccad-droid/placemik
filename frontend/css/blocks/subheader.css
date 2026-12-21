@@ -1,0 +1,25 @@
+.subheader {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Скрытая по умолчанию группа баннеров */
+.subheader__extra {
+  display: none;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Когда каталог скрыт — каталог не показываем, а extra показываем */
+.subheader--catalog-hidden .catalog-nav {
+  display: none;
+}
+
+.subheader--catalog-hidden .subheader__extra {
+  display: flex;
+}
+
+.shops__banner-img{
+  width: 295px;
+  height: 162px;
+}

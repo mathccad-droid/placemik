@@ -1,0 +1,10 @@
+.watch-story {
+  height: 334px;
+  padding-top: 27px;
+}
+
+.watch-story__grid {
+  width: 1280px;
+  display: flex;
+  gap: 18px;
+}

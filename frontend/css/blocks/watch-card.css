@@ -1,0 +1,28 @@
+.watch-card {
+  display: flex;
+  width: 241px;
+  height: 180px;
+  background-color: var(--color-white);
+}
+
+.watch-card__img {
+  width: 108px;
+  height: 108px;
+  flex-shrink: 0;
+}
+
+
+.watch-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.watch-card__body {
+  padding: 8px;
+}
+
+.watch-card__title {
+  font-size: 12px;
+  margin-bottom: 8px;
+}

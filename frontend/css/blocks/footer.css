@@ -1,0 +1,131 @@
+.footer {
+  position: relative;
+  display: flex;
+  height: 328px;
+  background: var(--gradient-main);
+  padding-left: 43px;
+}
+
+.footer__nav {
+  padding-top: 40px;
+  display: flex;
+  gap: 100px;
+}
+
+.footer__col {
+  display: grid;
+  gap: 5px;
+}
+
+.footer__col:nth-child(1) {
+  height: 157px;
+  width: 165px;
+}
+
+.footer__col:nth-child(2) {
+  height: 102px;
+  width: 184px;
+}
+
+.footer__col:nth-child(3) {
+  height: 158px;
+  width: 285px;
+}
+
+.footer__col-title {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--color-white);
+}
+
+.footer__link {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 190%;
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+.footer__logo {
+  position: absolute;
+  bottom: 20px;
+}
+
+.footer__side {
+  display: grid;
+}
+
+.footer__subscribe {
+  margin-top: 40px;
+  width: 404px;
+  height: 73px;
+}
+
+.footer__subscribe-text {
+  height: 16px;
+  color: var(--color-white);
+  font-size: 14px;
+}
+
+.footer__form {
+  display: flex;
+  margin-top: 35px;
+  gap: 15px;
+}
+
+.footer__input {
+  width: 260px;
+  height: 35px;
+  background-color: transparent;
+  border: 1px solid var(--color-white);
+  padding: 0 10px;
+  color: var(--color-white);
+  outline: none;
+}
+
+.footer__btn {
+  width: 130px;
+  height: 35px;
+  background: var(--color-white);
+  border: none;
+  cursor: pointer;
+  margin-right: 43px;
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.footer__btn-text {
+  background-image: var(--gradient-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.footer__social {
+  width: 135px;
+  height: 63px;
+  display: grid;
+}
+
+.footer__social-title {
+  color: var(--color-white);
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer__social-list {
+  display: flex;
+  gap: 32px;
+}
+
+.footer__social-icon {
+  width: 30px;
+  height: 30px;
+}

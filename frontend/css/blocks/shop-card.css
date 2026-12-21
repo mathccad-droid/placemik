@@ -1,0 +1,34 @@
+.shop-card {
+  background-color: var(--color-white);
+  width: 296px;
+  height: 208px;
+  padding-top: 25px;
+}
+
+.shop-card__header {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 25px;
+  justify-content: center;
+  align-items: center;
+}
+
+.shop-card__name-text {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-black);
+}
+
+.shop-card__products {
+  display: flex;
+  justify-content: center;
+  margin-left: 20px;
+}
+
+.shop-card__product-img {
+  width: 80px;
+  max-height: 80px;
+}
