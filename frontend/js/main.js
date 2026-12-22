@@ -2,6 +2,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const API_URL = 'http://127.0.0.1:8000/api';
   const productsCache = new Map();
 
+  const KEY = 'placemik_id';
+
+  const getViewedIds = () =>
+    JSON.parse(localStorage.getItem(KEY) || '[]');
+
+  const saveViewedId = (id) => {
+    const ids = [id, ...getViewedIds().filter((x) => x !== id)].slice(0, 10);
+    localStorage.setItem(KEY, JSON.stringify(ids));
+  };
+
   function formatPrice(value) {
     if (value === null || value === undefined) return '';
     const num = Math.round(Number(value));
@@ -95,6 +105,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const id = Number(card.dataset.productId);
     const product = productsCache.get(id);
+
+    saveViewedId(id);
     openProductModal(card, product);
   });
 
